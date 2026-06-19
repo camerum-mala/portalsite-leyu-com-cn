@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://camerum-mala.github.io/portalsite-leyu-com-cn/sitemap.xml

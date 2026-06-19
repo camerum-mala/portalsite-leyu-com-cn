@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>乐鱼体育 · 简明访问指南</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #fafaf8;
+      color: #1e1e1e;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+      line-height: 1.7;
+      padding: 2rem 1.2rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .page {
+      max-width: 680px;
+      width: 100%;
+    }
+
+    /* hero 区极简开场 */
+    .hero {
+      margin: 2rem 0 1.8rem 0;
+    }
+
+    .hero p {
+      font-size: 1.5rem;
+      font-weight: 380;
+      letter-spacing: 0.02em;
+      color: #2b2b2b;
+      line-height: 1.5;
+      border-left: 4px solid #b7b7b7;
+      padding-left: 1.2rem;
+    }
+
+    .hero p span {
+      font-weight: 500;
+      color: #2a5c4a;
+    }
+
+    h1 {
+      font-size: 1.1rem;
+      font-weight: 400;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: #727272;
+      margin: 0 0 0.5rem 0;
+    }
+
+    h2 {
+      font-size: 1.4rem;
+      font-weight: 450;
+      margin: 2.2rem 0 1rem 0;
+      letter-spacing: -0.01em;
+      border-bottom: 1px solid #dedede;
+      padding-bottom: 0.3rem;
+      color: #1e2b26;
+    }
+
+    h3 {
+      font-size: 1.1rem;
+      font-weight: 450;
+      margin: 1.5rem 0 0.6rem 0;
+      color: #2a3e36;
+    }
+
+    p {
+      margin-bottom: 1.2rem;
+      font-size: 1rem;
+    }
+
+    .intro {
+      background: #f4f2ed;
+      padding: 1.6rem 1.6rem;
+      border-radius: 20px;
+      margin: 2rem 0 1.8rem 0;
+    }
+
+    .intro p {
+      margin-bottom: 0.6rem;
+      font-size: 1.02rem;
+    }
+
+    .intro p:last-child {
+      margin-bottom: 0;
+    }
+
+    a {
+      color: #1a6b50;
+      text-decoration: none;
+      border-bottom: 1px solid #c7d4ce;
+      transition: border-color 0.15s;
+    }
+
+    a:hover {
+      border-bottom-color: #1a6b50;
+    }
+
+    /* 特点卡片列表 — 故事叙述式 */
+    .feature-list {
+      list-style: none;
+      margin: 1.8rem 0 2rem 0;
+      padding: 0;
+    }
+
+    .feature-list li {
+      background: #ffffff;
+      border: 1px solid #e6e6e1;
+      border-radius: 24px;
+      padding: 1.2rem 1.4rem;
+      margin-bottom: 1rem;
+      transition: box-shadow 0.15s;
+    }
+
+    .feature-list li:hover {
+      box-shadow: 0 4px 14px rgba(0,0,0,0.04);
+    }
+
+    .feature-list li strong {
+      display: inline-block;
+      font-weight: 500;
+      color: #1c4b3b;
+      margin-bottom: 0.2rem;
+      font-size: 1.05rem;
+    }
+
+    .feature-list li p {
+      margin: 0.2rem 0 0 0;
+      font-size: 0.95rem;
+      color: #3a3a3a;
+    }
+
+    .note-box {
+      background: #f2f2ef;
+      border-radius: 18px;
+      padding: 1.4rem 1.6rem;
+      margin: 2.2rem 0 1.8rem 0;
+    }
+
+    .note-box p {
+      font-size: 0.95rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .note-box p:last-of-type {
+      margin-bottom: 0;
+    }
+
+    .faq-summary {
+      border-top: 1px solid #dddcd7;
+      padding-top: 1.8rem;
+      margin-top: 2.4rem;
+    }
+
+    .faq-item {
+      margin-bottom: 1rem;
+    }
+
+    .faq-item .q {
+      font-weight: 450;
+      color: #1f2a25;
+      margin-bottom: 0.15rem;
+    }
+
+    .faq-item .a {
+      color: #4c4c4c;
+      font-size: 0.95rem;
+      padding-left: 0.6rem;
+      border-left: 2px solid #d0d0ca;
+    }
+
+    .footer-note {
+      margin: 2.8rem 0 1.2rem 0;
+      font-size: 0.85rem;
+      color: #898984;
+      text-align: center;
+      border-top: 1px solid #e5e5e0;
+      padding-top: 2rem;
+    }
+
+    @media (max-width: 480px) {
+      body {
+        padding: 1.5rem 1rem;
+      }
+      .hero p {
+        font-size: 1.25rem;
+        padding-left: 1rem;
+      }
+      h2 {
+        font-size: 1.2rem;
+      }
+      .intro {
+        padding: 1.2rem 1.2rem;
+      }
+      .feature-list li {
+        padding: 1rem 1.1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+
+    <!-- hero 开场短句 -->
+    <div class="hero">
+      <h1>简明指南 · 乐鱼体育</h1>
+      <p>一段话讲清入口，<br>一次安静的浏览。</p>
+    </div>
+
+    <!-- 承接段落：从访问提醒切入 -->
+    <div class="intro">
+      <p>当你想要快速抵达一个熟悉的地方，最直接的方式往往被忽略——书签、搜索、或者直接输入地址。对于习惯使用 <a href="https://portalsite-leyu.com.cn">乐鱼体育</a> 的朋友，记住正确的站点入口，能省去不少绕路的时间。</p>
+      <p>这个页面不是广告，而是一个安静的指引。下面列出了几个你可能关心的方面，以及一点实用提醒。</p>
+    </div>
+
+    <!-- 特点列表：从简明指南和访问场景展开 -->
+    <h2>几个值得留意的特点</h2>
+    <ul class="feature-list">
+      <li>
+        <strong>入口清晰 · 指向明确</strong>
+        <p>平台主域长期稳定，通常可直接通过浏览器打开。建议将 <a href="https://portalsite-leyu.com.cn">乐鱼体育</a> 加入浏览器收藏夹，每次访问无需重复搜索。</p>
+      </li>
+      <li>
+        <strong>界面简洁 · 功能区易找</strong>
+        <p>页面布局偏重内容展示，主要导航和功能入口一般位于顶部或侧边栏。初次使用只需稍作浏览即可找到所需版块。</p>
+      </li>
+      <li>
+        <strong>浏览环境 · 自行判断</strong>
+        <p>任何线上平台都可能遇到临时调整或维护。如果你发现页面加载异常，可稍后再试，或通过其他可靠渠道确认状态。</p>
+      </li>
+      <li>
+        <strong>信息更新 · 保持留意</strong>
+        <p>网站内容会随运营需要调整，一些公告或提示可能出现在首页横幅或通知区。定期打开首页扫一眼，能避免错过重要的变化。</p>
+      </li>
+    </ul>
+
+    <!-- 温和提醒 / 使用场景 -->
+    <div class="note-box">
+      <p><strong>一点小建议：</strong></p>
+      <p>如果你很长时间没有访问，不妨先确认一下自己保存的链接是否还是 <a href="https://portalsite-leyu.com.cn">乐鱼体育</a> 的当前地址。网络环境中，保持链接准确比什么都重要。</p>
+      <p>另外，不要通过来路不明的第三方链接进入，始终使用你信任的入口。</p>
+    </div>
+
+    <!-- FAQ 摘要（简洁、克制） -->
+    <div class="faq-summary">
+      <h2>常见疑问摘要</h2>
+      <div class="faq-item">
+        <p class="q">Q: 这个链接一定有效吗？</p>
+        <p class="a">域名本身长期指向平台。但由于网络环境或维护，偶尔可能出现暂时无法访问的情况。建议稍后重试。</p>
+      </div>
+      <div class="faq-item">
+        <p class="q">Q: 需要注册或下载额外软件吗？</p>
+        <p class="a">直接在浏览器中打开即可查看内容。部分功能可能需要注册账户，按页面提示操作即可。</p>
+      </div>
+      <div class="faq-item">
+        <p class="q">Q: 页面内容会不会总变？</p>
+        <p class="a">首页会有日常更新，但主要结构和入口通常保持稳定。如果发现布局变化，留意顶部导航就能适应。</p>
+      </div>
+    </div>
+
+    <!-- 温和结尾 -->
+    <div class="footer-note">
+      <p>希望这个简短的页面能帮你更顺畅地抵达你想去的地方。</p>
+      <p style="margin-top: 0.4rem;">— 仅作为访问指南，不构成任何诱导或承诺 —</p>
+    </div>
+
+  </div>
+</body>
+</html>
