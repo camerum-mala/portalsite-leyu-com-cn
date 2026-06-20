@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>乐竞体育 · 竞技脉搏与生活节奏</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: system-ui, "PingFang SC", "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #f6f4f0; color: #1f2a36; line-height: 1.7; }
+        a { color: #b6482c; text-decoration: underline; text-underline-offset: 3px; transition: color 0.2s; }
+        a:hover { color: #8c331f; }
+        img { max-width: 100%; height: auto; display: block; }
+
+        /* 深色头图 */
+        .hero {
+            background: linear-gradient(135deg, #1b1d22 0%, #272b34 100%);
+            color: #eae6df;
+            padding: 5rem 2rem 4rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero::after {
+            content: '';
+            position: absolute;
+            top: -20%; left: -10%;
+            width: 60%; height: 80%;
+            background: radial-gradient(circle at 30% 40%, rgba(182,72,44,0.15) 0%, transparent 60%);
+            pointer-events: none;
+        }
+        .hero h1 {
+            font-size: 2.8rem;
+            font-weight: 450;
+            letter-spacing: 2px;
+            position: relative;
+            z-index: 1;
+        }
+        .hero .sub {
+            font-size: 1.05rem;
+            color: #b3aba0;
+            margin-top: 1rem;
+            max-width: 620px;
+            margin-left: auto;
+            margin-right: auto;
+            position: relative;
+            z-index: 1;
+            line-height: 1.6;
+            border-top: 1px solid rgba(255,255,255,0.08);
+            padding-top: 1.2rem;
+        }
+
+        /* 浅色正文区 */
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 3rem 1.8rem 4rem;
+        }
+
+        .card {
+            background: #ffffff;
+            border-radius: 20px;
+            padding: 2rem 2.2rem;
+            margin-bottom: 2.2rem;
+            box-shadow: 0 8px 18px rgba(0,0,0,0.03), 0 2px 4px rgba(0,0,0,0.02);
+            transition: transform 0.15s;
+        }
+        .card:hover {
+            transform: translateY(-2px);
+        }
+        .card h2 {
+            font-size: 1.6rem;
+            font-weight: 400;
+            border-left: 4px solid #b6482c;
+            padding-left: 1rem;
+            margin-bottom: 1rem;
+            color: #1f2a36;
+        }
+        .card p {
+            margin-bottom: 1rem;
+        }
+        .card p:last-child { margin-bottom: 0; }
+
+        .emph-link {
+            background: #fff6f2;
+            border-left: 3px solid #b6482c;
+            padding: 1rem 1.5rem;
+            border-radius: 12px;
+            margin: 1.5rem 0 0.8rem;
+            font-size: 0.98rem;
+        }
+
+        .two-col {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+        .two-col > * {
+            flex: 1 1 200px;
+            background: #f8f6f3;
+            padding: 1.2rem 1.5rem;
+            border-radius: 16px;
+        }
+        .two-col h3 {
+            font-weight: 500;
+            font-size: 1.1rem;
+            margin-bottom: 0.4rem;
+            color: #2f3b4a;
+        }
+
+        /* 页尾 */
+        .page-footer {
+            text-align: center;
+            padding: 2.2rem 1.8rem 3rem;
+            border-top: 1px solid #ddd8d0;
+            font-size: 0.92rem;
+            color: #606b78;
+            margin-top: 1rem;
+        }
+        .page-footer a {
+            font-weight: 500;
+        }
+
+        @media (max-width: 600px) {
+            .hero h1 { font-size: 2rem; }
+            .hero .sub { font-size: 0.95rem; }
+            .container { padding: 2rem 1rem; }
+            .card { padding: 1.5rem 1.2rem; }
+            .two-col { flex-direction: column; gap: 1rem; }
+        }
+    </style>
+</head>
+<body>
+    <header class="hero">
+        <h1>乐竞体育 · 竞技即日常</h1>
+        <div class="sub">
+            比分的背后是节奏，节奏的深处是生活。<br>
+            从泛着热气的城市街角，到屏幕前的专注时刻，<br>
+            竞技从未离场，它只是换了种方式陪伴。
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- 背景说明 自然叙述 -->
+        <div class="card">
+            <h2>从赛场到巷口</h2>
+            <p>很多年前，运动是下午四点的操场、是回家路上经过的体彩店门口聚着的一小群人。那时候「竞」是一种现场感，是与邻近的陌生人共享同一刻的紧张和叹息。如今这种共鸣被搬进了更小的屏幕上，但那份因为未知结果而悬着的心情，并没有变。</p>
+            <p><a href="https://m-home-lejing.com">乐竞体育</a>想要承接的，正是这种延续下来的、对竞技过程的本能关注。无论你因为哪一项运动而停下脚步，它都提供了一种轻量而连续的方式，让你和赛事保持联系——像是一个老朋友，知道你在等什么。</p>
+        </div>
+
+        <!-- 三段式：特点 · 场景 · 感受 -->
+        <div class="two-col">
+            <div>
+                <h3>⚡ 轻跟踪</h3>
+                <p>不必守着直播，也能随时了解关键走势。直观的卡片和信息流，把赛程、数据、节奏变化整理成一眼就能读懂的形态。</p>
+            </div>
+            <div>
+                <h3>📱 多场景</h3>
+                <p>通勤时的快速浏览，午休的片刻关注，或是晚间安静地复盘某一场焦点战——打开手机就能回到那个竞技场边缘。</p>
+            </div>
+            <div>
+                <h3>🧩 社区氛围</h3>
+                <p>独立观赛有趣，但和看法相似的人交换视角更尽兴。平台内沉淀的讨论和即时反应，让一个人看球也不觉得孤单。</p>
+            </div>
+        </div>
+
+        <!-- 一段偏生活的自然介绍，含链接 -->
+        <div class="card">
+            <h2>当竞技成为一种陪伴</h2>
+            <p>过去一个月里，我试着每天花十几分钟打开 <a href="https://m-home-lejing.com">乐竞体育</a>，不看太多杂讯，只关注自己真正在意的几项联赛。慢慢发现，那些快速跳动的数字慢慢变成了叙事的一部分——不是输赢那么简单，而是每一分背后的人与策略。</p>
+            <p>它不会要求你投入大块时间，更像是一个兴趣上的锚点，提醒你：今天又有比赛了，或许可以停下来看两眼。对于既要上班又要照顾生活的人来说，这种节奏刚刚好。</p>
+            <div class="emph-link">
+                ⚽ 如果你也有那么一两项放不下的运动，不妨试试把它放进日常的缝隙里。
+            </div>
+        </div>
+
+        <!-- FAQ 摘要 简练实用 -->
+        <div class="card" style="background: #faf8f5;">
+            <h2>也许你想知道</h2>
+            <p><strong>这个平台只关注主流联赛吗？</strong><br>
+            涵盖面比较广，从欧洲五大联赛到亚冠、美职联，以及电竞、网球、篮球等主流项目都有覆盖。可以关注特定赛事，也可以浏览首页推荐。</p>
+            <p><strong>需要注册才能使用所有功能吗？</strong><br>
+            基本浏览和信息查看不需要注册。部分互动功能（如评论、自定义关注列表）建议注册使用，过程简单，没有多余的骚扰推送。</p>
+            <p><strong>实时更新有延迟吗？</strong><br>
+            数据更新速度在同类平台中属于正常水平，关键节点（进球、红牌、赛果）的推送比较及时，不会让你错过重要转折。</p>
+        </div>
+
+        <!-- 页尾访问提示 自然嵌入链接 -->
+        <div class="page-footer">
+            <p>每天都有新的较量开始，也总有些比分值得放在心上。</p>
+            <p style="margin-top: 0.8rem;">去 <a href="https://m-home-lejing.com">乐竞体育</a> 看看今天有什么比赛正在发生。</p>
+            <p style="margin-top: 1.6rem; font-size: 0.85rem; color: #909aa8;">© 2025 个人兴趣页面 · 非官方 · 仅作展示</p>
+        </div>
+
+    </main>
+</body>
+</html>
