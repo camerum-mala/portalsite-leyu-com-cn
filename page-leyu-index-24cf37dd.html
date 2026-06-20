@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>leyu · 网站用途速览</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(145deg, #fbe9d2 0%, #f5d9c6 40%, #edd2b3 100%);
+            min-height: 100vh;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans SC", sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem 1.5rem;
+            line-height: 1.6;
+            color: #2a231f;
+        }
+
+        .card {
+            max-width: 920px;
+            width: 100%;
+            background: #fffffffa;
+            backdrop-filter: blur(4px);
+            border-radius: 40px 18px 40px 18px;
+            padding: 3rem 2.5rem;
+            box-shadow: 0 20px 40px -12px rgba(100, 60, 30, 0.3), 0 8px 16px -6px rgba(0, 0, 0, 0.05);
+            transition: box-shadow 0.2s;
+        }
+
+        .hero-tag {
+            display: inline-block;
+            background: #e3c2a6;
+            color: #3d2c1f;
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 0.05em;
+            padding: 0.25rem 1rem;
+            border-radius: 40px;
+            margin-bottom: 1.2rem;
+        }
+
+        h1 {
+            font-size: 2.4rem;
+            font-weight: 550;
+            letter-spacing: -0.01em;
+            line-height: 1.2;
+            color: #1c150f;
+            margin-bottom: 0.25rem;
+        }
+
+        .subhead {
+            font-size: 1.1rem;
+            color: #674b36;
+            border-left: 4px solid #dbb594;
+            padding-left: 1rem;
+            margin: 1.5rem 0 1.8rem 0;
+        }
+
+        .intro-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem 2.5rem;
+            margin: 2rem 0 1.5rem;
+        }
+
+        .intro-col {
+            flex: 1 1 260px;
+        }
+
+        .intro-col h2 {
+            font-size: 1.15rem;
+            font-weight: 600;
+            color: #4f3727;
+            margin-bottom: 0.5rem;
+            border-bottom: 2px solid #eedaca;
+            padding-bottom: 0.3rem;
+        }
+
+        .intro-col p {
+            font-size: 0.95rem;
+            color: #3f3127;
+            margin-top: 0.4rem;
+        }
+
+        .feature-list {
+            list-style: none;
+            margin: 1.8rem 0 2rem;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem 1.8rem;
+            background: #fdf7f0;
+            padding: 1.6rem 1.8rem;
+            border-radius: 28px 8px 28px 8px;
+        }
+
+        .feature-list li {
+            font-size: 0.95rem;
+            display: flex;
+            align-items: flex-start;
+            gap: 0.6rem;
+            color: #2e241c;
+        }
+
+        .feature-list li::before {
+            content: "●";
+            color: #c2926a;
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+
+        .scene-box {
+            background: #f4ebe3;
+            border-radius: 24px 8px 24px 8px;
+            padding: 1.5rem 1.8rem;
+            margin: 1.8rem 0;
+        }
+
+        .scene-box p {
+            font-size: 0.95rem;
+            color: #32281f;
+        }
+
+        .scene-box strong {
+            color: #7a563b;
+            font-weight: 600;
+        }
+
+        .faq-mini {
+            margin: 2rem 0 1.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.8rem;
+        }
+
+        .faq-item {
+            border-left: 3px solid #dbb594;
+            padding-left: 1rem;
+        }
+
+        .faq-item .q {
+            font-weight: 600;
+            font-size: 0.95rem;
+            color: #3d2a1b;
+        }
+
+        .faq-item .a {
+            font-size: 0.9rem;
+            color: #4b392b;
+            margin-top: 0.1rem;
+        }
+
+        .link-sentence {
+            background: #f5ede5;
+            padding: 1.5rem 1.8rem;
+            border-radius: 60px 12px 60px 12px;
+            font-size: 1rem;
+            text-align: center;
+            margin-top: 1.8rem;
+            color: #2f231b;
+        }
+
+        .link-sentence a {
+            color: #6d4c31;
+            background: transparent;
+            text-decoration: none;
+            font-weight: 600;
+            padding: 0.15rem 0.6rem;
+            border-radius: 40px;
+            border: 1.5px solid #dbb594;
+            transition: background 0.2s, color 0.2s;
+            display: inline-block;
+        }
+
+        .link-sentence a:hover {
+            background: #dbb594;
+            color: #1f140e;
+        }
+
+        .note {
+            margin-top: 2rem;
+            font-size: 0.8rem;
+            color: #7d695a;
+            text-align: center;
+            letter-spacing: 0.02em;
+        }
+
+        @media (max-width: 640px) {
+            body {
+                padding: 1rem 0.8rem;
+            }
+            .card {
+                padding: 2rem 1.2rem;
+                border-radius: 28px 12px 28px 12px;
+            }
+            h1 {
+                font-size: 1.8rem;
+            }
+            .feature-list {
+                grid-template-columns: 1fr;
+                padding: 1.2rem;
+            }
+            .intro-grid {
+                flex-direction: column;
+                gap: 1.5rem;
+            }
+            .link-sentence {
+                padding: 1.2rem 1rem;
+                border-radius: 40px 12px 40px 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="card">
+    <span class="hero-tag">快速识别 · 用途说明</span>
+    <h1>leyu 是什么</h1>
+    <div class="subhead">
+        一个聚合信息与工具访问的轻量化平台，帮助用户快速定位目标页面、获取结构化内容。
+    </div>
+
+    <div class="intro-grid">
+        <div class="intro-col">
+            <h2>摘要</h2>
+            <p><strong>leyu</strong> 提供简洁的入口和分类引导，用户无需记忆复杂路径即可触及常用功能或信息模块。页面结构直白，减少冗余跳转。</p>
+        </div>
+        <div class="intro-col">
+            <h2>适用场景</h2>
+            <p>日常信息查询、快速导航、工具跳转、内容预览。适合希望节省操作步骤、偏好清爽界面的使用者。</p>
+        </div>
+    </div>
+
+    <ul class="feature-list">
+        <li>入口集中，减少多级菜单查找</li>
+        <li>内容分区清晰，降低认知负荷</li>
+        <li>响应式布局，移动端同样流畅</li>
+        <li>无冗余弹窗或过度推广干扰</li>
+        <li>链接直达，不经过中间页</li>
+        <li>视觉风格中性，聚焦功能本身</li>
+    </ul>
+
+    <div class="scene-box">
+        <p><strong>使用建议：</strong> 将 <strong>leyu</strong> 设为你浏览器的常驻标签页或起始页之一，日常需要访问特定资源或工具时，直接通过页面上的分类卡片定位，不必依赖书签或搜索引擎多次过滤。对于临时查找的内容，页面内的搜索或索引区域可提供更快的路径。</p>
+    </div>
+
+    <div class="faq-mini">
+        <div class="faq-item">
+            <div class="q">— 这个页面和主流导航站有什么不同？</div>
+            <div class="a">更侧重内容预览与直接访问，部分板块提供摘要说明，不只是罗列链接。</div>
+        </div>
+        <div class="faq-item">
+            <div class="q">— 是否需要注册或登录才能使用？</div>
+            <div class="a">无需任何账户，打开页面即可使用所有公开入口。部分功能可能依赖外部服务，但访问本身不收集个人信息。</div>
+        </div>
+        <div class="faq-item">
+            <div class="q">— 页面内容会频繁变动吗？</div>
+            <div class="a">核心结构保持稳定，链接与分类会根据实际可用性进行适度更新，以保持指向有效。</div>
+        </div>
+    </div>
+
+    <div class="link-sentence">
+        如果你正在寻找一个轻量、直接的访问起点，不妨试试 <a href="https://page--leyu.com">leyu</a>，从首页快速抵达你需要的区域。
+    </div>
+
+    <div class="note">
+        本页面仅作用途说明 · 不包含任何诱导性承诺或夸大描述
+    </div>
+</div>
+</body>
+</html>
